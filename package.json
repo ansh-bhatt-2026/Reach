@@ -1,0 +1,10 @@
+{
+  "name": "reach",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Safer one-shot hostname and IP reachability checks",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}
